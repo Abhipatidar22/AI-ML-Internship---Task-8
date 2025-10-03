@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+venv/
+.venv/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build/Reports (optional keep artifacts; comment out to ignore)
+# elbow_plot.png
+# cluster_plot.png
+# clustered_data.csv
+# report.txt
+
+# Old outputs folder if present
+outputs/
